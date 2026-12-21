@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>My Live Website</title>
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: lightpink;
+            margin: 0;
+        }
+
+        header {
+            background-color: black;
+            color: white;
+            padding: 20px;
+        }
+
+        section {
+            padding: 50px;
+        }
+
+        button {
+            background-color: black;
+            color: white;
+            padding: 12px 20px;
+            border: none;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: purple;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to My Website</h1>
+    </header>
+
+    <section>
+        <h2>About Me</h2>
+        <p>This is my first live website
+        hosted using GitHub Pages.</p>
+
+        <button onclick="showMessage()">
+            Click Here
+        </button>
+        <p id="message"></p>
+    </section>
+
+    <script>
+        function showMessage() {
+            document.getElementById("message")
+            .innerHTML = "Thank you for visiting!";
+        }
+    </script>
+
+</body>
+</html>
